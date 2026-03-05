@@ -1,0 +1,54 @@
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  padding: 16px 24px;
+
+  background: #020617;
+  color: white;
+}
+
+.logo {
+  font-size: 18px;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.head-text {
+  display: flex;
+  flex-direction: column;
+}
+
+.add-btn {
+  background: #22c55e;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 6px;
+  color: white;
+  cursor: pointer;
+}
+.logo-img {
+  width: 100%;
+  filter: invert(26%) sepia(89%) saturate(1583%) hue-rotate(95deg) brightness(120%) contrast(106%);
+}   
+
+.logo-section{
+  width: 45px;
+}
+
+button {
+
+  background: #22c55e;
+  border: none;
+
+  padding: 8px 16px;
+
+  border-radius: 6px;
+
+  color: white;
+  cursor: pointer;
+
+}

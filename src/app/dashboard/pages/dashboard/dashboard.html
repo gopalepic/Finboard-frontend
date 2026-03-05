@@ -1,0 +1,9 @@
+<div class="dashboard-grid">
+
+    @for(widget of dashboardState.widgets(); track widget.id) {
+        <app-widget-shell [widget]="widget">
+            
+        </app-widget-shell>
+    }
+    
+</div>
