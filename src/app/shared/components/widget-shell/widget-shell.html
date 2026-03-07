@@ -1,1 +1,13 @@
-<p>widget-shell works!</p>
+<div class="widget">
+
+  <div class="widget-header">
+    <span>{{ widget.title }}</span>
+    <button (click)="removeWidget()">✕</button>
+  </div>
+
+  <ng-container
+    *ngComponentOutlet="component;
+      inputs: { widget: widget }">
+  </ng-container>
+
+</div>

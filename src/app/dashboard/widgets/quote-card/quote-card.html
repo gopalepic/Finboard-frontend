@@ -1,1 +1,33 @@
-<p>quote-card works!</p>
+@if (loading()) {
+
+  <div class="loading">
+    Loading...
+  </div>
+
+} @else if (error()) {
+
+  <div class="error">
+    {{ error() }}
+  </div>
+
+} @else if (quote()) {
+
+  <div class="quote-card">
+
+    <h3>{{ quote()?.symbol }}</h3>
+
+    <p class="price">
+      ${{ quote()?.price }}
+    </p>
+
+    <span
+      class="change"
+      [class.positive]="quote()?.changePercent?.includes('+')"
+      [class.negative]="quote()?.changePercent?.includes('-')"
+    >
+      {{ quote()?.changePercent }}
+    </span>
+
+  </div>
+
+}

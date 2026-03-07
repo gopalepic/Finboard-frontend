@@ -1,0 +1,33 @@
+.quote-card {
+
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+
+}
+
+.price {
+
+  font-size: 22px;
+  font-weight: 600;
+
+}
+
+.change {
+
+  font-weight: 500;
+
+}
+
+.positive {
+  color: #22c55e;
+}
+
+.negative {
+  color: #ef4444;
+}
+
+.loading,
+.error {
+  padding: 20px;
+}

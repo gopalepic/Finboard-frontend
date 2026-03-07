@@ -16,8 +16,8 @@ export class Header{
     const newWidget = {
       id: Date.now().toString(),
       type: 'quote' as WidgetType,
-      symbol: 'AAPL',
-      title: 'Apple Inc.'
+      symbol: 'IBM',
+      title: 'American multinational technology corporation'
     }
     this.dashboardState.addWidget(newWidget);
   }
